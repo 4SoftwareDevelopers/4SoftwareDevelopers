@@ -18,6 +18,10 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/SCXkW34L_Rk' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/SCXkW34L_Rk/mqdefault.jpg' alt='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' title='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' />
+</a>
+
 <a href='https://youtu.be/EgjxGIMgEZ8' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/EgjxGIMgEZ8/mqdefault.jpg' alt='En Java, final no es final' title='En Java, final no es final' />
 </a>
@@ -36,10 +40,6 @@
 
 <a href='https://youtu.be/BsSDEUGxTTM' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/BsSDEUGxTTM/mqdefault.jpg' alt='¿Qué recolector de basura usa tu app Java? (y cuál usar)' title='¿Qué recolector de basura usa tu app Java? (y cuál usar)' />
-</a>
-
-<a href='https://youtu.be/rMDVXmJ0bcs' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/rMDVXmJ0bcs/mqdefault.jpg' alt='90% de ahorro en #aws' title='90% de ahorro en #aws' />
 </a>
 
 

@@ -18,6 +18,10 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/ApHeaG0nkD4' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/ApHeaG0nkD4/mqdefault.jpg' alt='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' title='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' />
+</a>
+
 <a href='https://youtu.be/SCXkW34L_Rk' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/SCXkW34L_Rk/mqdefault.jpg' alt='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' title='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' />
 </a>
@@ -36,10 +40,6 @@
 
 <a href='https://youtu.be/tWOzAY3UMRg' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/tWOzAY3UMRg/mqdefault.jpg' alt='Imagínate perder 460 millones de dólares después de un despliegue #programming' title='Imagínate perder 460 millones de dólares después de un despliegue #programming' />
-</a>
-
-<a href='https://youtu.be/BsSDEUGxTTM' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/BsSDEUGxTTM/mqdefault.jpg' alt='¿Qué recolector de basura usa tu app Java? (y cuál usar)' title='¿Qué recolector de basura usa tu app Java? (y cuál usar)' />
 </a>
 
 

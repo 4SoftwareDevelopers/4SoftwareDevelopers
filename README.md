@@ -18,6 +18,10 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/r_oY0860YIE' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/r_oY0860YIE/mqdefault.jpg' alt='Solo una gran nube tiene región completa aquí (y no es AWS)' title='Solo una gran nube tiene región completa aquí (y no es AWS)' />
+</a>
+
 <a href='https://youtu.be/ApHeaG0nkD4' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/ApHeaG0nkD4/mqdefault.jpg' alt='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' title='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' />
 </a>
@@ -36,10 +40,6 @@
 
 <a href='https://youtu.be/MlxF1DujNeU' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/MlxF1DujNeU/mqdefault.jpg' alt='Las vulnerabilidades de Java se dispararon en 2026' title='Las vulnerabilidades de Java se dispararon en 2026' />
-</a>
-
-<a href='https://youtu.be/tWOzAY3UMRg' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/tWOzAY3UMRg/mqdefault.jpg' alt='Imagínate perder 460 millones de dólares después de un despliegue #programming' title='Imagínate perder 460 millones de dólares después de un despliegue #programming' />
 </a>
 
 

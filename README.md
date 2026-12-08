@@ -18,6 +18,18 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/TlKRIaC4SMU' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/TlKRIaC4SMU/mqdefault.jpg' alt='Las 2 vulnerabilidades críticas de Java en 2026: certificados de eMudhra #java' title='Las 2 vulnerabilidades críticas de Java en 2026: certificados de eMudhra #java' />
+</a>
+
+<a href='https://youtu.be/tX3ReQpJauA' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/tX3ReQpJauA/mqdefault.jpg' alt='Oracle ahora busca vulnerabilidades con IA, y no solo en Java #java' title='Oracle ahora busca vulnerabilidades con IA, y no solo en Java #java' />
+</a>
+
+<a href='https://youtu.be/1-IyiFf0qkY' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/1-IyiFf0qkY/mqdefault.jpg' alt='OpenJDK: de 12 vulnerabilidades corregidas en 2025 a 78 en 2026 (hasta octubre) #java' title='OpenJDK: de 12 vulnerabilidades corregidas en 2025 a 78 en 2026 (hasta octubre) #java' />
+</a>
+
 <a href='https://youtu.be/r_oY0860YIE' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/r_oY0860YIE/mqdefault.jpg' alt='Solo una gran nube tiene región completa aquí (y no es AWS)' title='Solo una gran nube tiene región completa aquí (y no es AWS)' />
 </a>
@@ -28,18 +40,6 @@
 
 <a href='https://youtu.be/SCXkW34L_Rk' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/SCXkW34L_Rk/mqdefault.jpg' alt='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' title='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' />
-</a>
-
-<a href='https://youtu.be/EgjxGIMgEZ8' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/EgjxGIMgEZ8/mqdefault.jpg' alt='En Java, final no es final' title='En Java, final no es final' />
-</a>
-
-<a href='https://youtu.be/5enWq0AEdAg' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/5enWq0AEdAg/mqdefault.jpg' alt='Java y la JVM REYES del Big Data' title='Java y la JVM REYES del Big Data' />
-</a>
-
-<a href='https://youtu.be/MlxF1DujNeU' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/MlxF1DujNeU/mqdefault.jpg' alt='Las vulnerabilidades de Java se dispararon en 2026' title='Las vulnerabilidades de Java se dispararon en 2026' />
 </a>
 
 

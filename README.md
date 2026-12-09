@@ -18,28 +18,28 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
-<a href='https://youtu.be/TlKRIaC4SMU' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/TlKRIaC4SMU/mqdefault.jpg' alt='Las 2 vulnerabilidades críticas de Java en 2026: certificados de eMudhra #java' title='Las 2 vulnerabilidades críticas de Java en 2026: certificados de eMudhra #java' />
+<a href='https://youtu.be/ZCQecmLymDw' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/ZCQecmLymDw/mqdefault.jpg' alt='Idempotencia: cómo evitar cobrar dos veces el mismo pago #backend' title='Idempotencia: cómo evitar cobrar dos veces el mismo pago #backend' />
 </a>
 
-<a href='https://youtu.be/tX3ReQpJauA' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/tX3ReQpJauA/mqdefault.jpg' alt='Oracle ahora busca vulnerabilidades con IA, y no solo en Java #java' title='Oracle ahora busca vulnerabilidades con IA, y no solo en Java #java' />
+<a href='https://youtu.be/gnt9enmYJwc' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/gnt9enmYJwc/mqdefault.jpg' alt='El reintento que puede cobrarle dos veces a tu cliente #backend' title='El reintento que puede cobrarle dos veces a tu cliente #backend' />
 </a>
 
-<a href='https://youtu.be/1-IyiFf0qkY' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/1-IyiFf0qkY/mqdefault.jpg' alt='OpenJDK: de 12 vulnerabilidades corregidas en 2025 a 78 en 2026 (hasta octubre) #java' title='OpenJDK: de 12 vulnerabilidades corregidas en 2025 a 78 en 2026 (hasta octubre) #java' />
+<a href='https://youtu.be/Ly4V-18eYYE' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/Ly4V-18eYYE/mqdefault.jpg' alt='Lo que abrió AWS no es una región #aws' title='Lo que abrió AWS no es una región #aws' />
 </a>
 
-<a href='https://youtu.be/r_oY0860YIE' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/r_oY0860YIE/mqdefault.jpg' alt='Solo una gran nube tiene región completa aquí (y no es AWS)' title='Solo una gran nube tiene región completa aquí (y no es AWS)' />
+<a href='https://youtu.be/dbIFRnOtZiE' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/dbIFRnOtZiE/mqdefault.jpg' alt='¿Oracle en Colombia tiene edificio propio? #cloud' title='¿Oracle en Colombia tiene edificio propio? #cloud' />
 </a>
 
-<a href='https://youtu.be/ApHeaG0nkD4' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/ApHeaG0nkD4/mqdefault.jpg' alt='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' title='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' />
+<a href='https://youtu.be/qK9UPA_n-MY' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/qK9UPA_n-MY/mqdefault.jpg' alt='¿Qué nube tiene región en Colombia? #cloud' title='¿Qué nube tiene región en Colombia? #cloud' />
 </a>
 
-<a href='https://youtu.be/SCXkW34L_Rk' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/SCXkW34L_Rk/mqdefault.jpg' alt='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' title='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' />
+<a href='https://youtu.be/-m5ohS10qZE' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/-m5ohS10qZE/mqdefault.jpg' alt='El paso de una saga que no se deshace #microservicios' title='El paso de una saga que no se deshace #microservicios' />
 </a>
 
 

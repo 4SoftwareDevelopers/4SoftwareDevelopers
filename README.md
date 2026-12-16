@@ -18,6 +18,10 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/O5viSgnVpbI' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/O5viSgnVpbI/mqdefault.jpg' alt='Cuándo NO usar virtual threads (y qué usar en su lugar)' title='Cuándo NO usar virtual threads (y qué usar en su lugar)' />
+</a>
+
 <a href='https://youtu.be/ZCQecmLymDw' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/ZCQecmLymDw/mqdefault.jpg' alt='Idempotencia: cómo evitar cobrar dos veces el mismo pago #backend' title='Idempotencia: cómo evitar cobrar dos veces el mismo pago #backend' />
 </a>
@@ -36,10 +40,6 @@
 
 <a href='https://youtu.be/qK9UPA_n-MY' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/qK9UPA_n-MY/mqdefault.jpg' alt='¿Qué nube tiene región en Colombia? #cloud' title='¿Qué nube tiene región en Colombia? #cloud' />
-</a>
-
-<a href='https://youtu.be/-m5ohS10qZE' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/-m5ohS10qZE/mqdefault.jpg' alt='El paso de una saga que no se deshace #microservicios' title='El paso de una saga que no se deshace #microservicios' />
 </a>
 
 

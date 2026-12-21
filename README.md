@@ -18,6 +18,10 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/c11qH9drBoQ' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/c11qH9drBoQ/mqdefault.jpg' alt='¿Vale la pena Java si la IA escribe el código?' title='¿Vale la pena Java si la IA escribe el código?' />
+</a>
+
 <a href='https://youtu.be/iz4yH5u71GA' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/iz4yH5u71GA/mqdefault.jpg' alt='¿Cuándo SÍ usar virtual threads? #java' title='¿Cuándo SÍ usar virtual threads? #java' />
 </a>
@@ -36,10 +40,6 @@
 
 <a href='https://youtu.be/WM6-NCCcUz0' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/WM6-NCCcUz0/mqdefault.jpg' alt='¿Virtual threads para cálculos pesados? #java' title='¿Virtual threads para cálculos pesados? #java' />
-</a>
-
-<a href='https://youtu.be/q4ihcB6NJOs' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/q4ihcB6NJOs/mqdefault.jpg' alt='¿Migrar de WebFlux a virtual threads? #java' title='¿Migrar de WebFlux a virtual threads? #java' />
 </a>
 
 

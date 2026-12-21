@@ -18,28 +18,28 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
-<a href='https://youtu.be/O5viSgnVpbI' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/O5viSgnVpbI/mqdefault.jpg' alt='Cuándo NO usar virtual threads (y qué usar en su lugar)' title='Cuándo NO usar virtual threads (y qué usar en su lugar)' />
+<a href='https://youtu.be/iz4yH5u71GA' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/iz4yH5u71GA/mqdefault.jpg' alt='¿Cuándo SÍ usar virtual threads? #java' title='¿Cuándo SÍ usar virtual threads? #java' />
 </a>
 
-<a href='https://youtu.be/ZCQecmLymDw' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/ZCQecmLymDw/mqdefault.jpg' alt='Idempotencia: cómo evitar cobrar dos veces el mismo pago #backend' title='Idempotencia: cómo evitar cobrar dos veces el mismo pago #backend' />
+<a href='https://youtu.be/B3L3Xqum6mo' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/B3L3Xqum6mo/mqdefault.jpg' alt='¿Qué es el pinning en virtual threads? #java' title='¿Qué es el pinning en virtual threads? #java' />
 </a>
 
-<a href='https://youtu.be/gnt9enmYJwc' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/gnt9enmYJwc/mqdefault.jpg' alt='El reintento que puede cobrarle dos veces a tu cliente #backend' title='El reintento que puede cobrarle dos veces a tu cliente #backend' />
+<a href='https://youtu.be/bSTiF3cu1wY' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/bSTiF3cu1wY/mqdefault.jpg' alt='ThreadLocal con virtual threads #java' title='ThreadLocal con virtual threads #java' />
 </a>
 
-<a href='https://youtu.be/Ly4V-18eYYE' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/Ly4V-18eYYE/mqdefault.jpg' alt='Lo que abrió AWS no es una región #aws' title='Lo que abrió AWS no es una región #aws' />
+<a href='https://youtu.be/1heyYpYtdS0' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/1heyYpYtdS0/mqdefault.jpg' alt='Virtual threads dentro de un pool: no #java' title='Virtual threads dentro de un pool: no #java' />
 </a>
 
-<a href='https://youtu.be/dbIFRnOtZiE' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/dbIFRnOtZiE/mqdefault.jpg' alt='¿Oracle en Colombia tiene edificio propio? #cloud' title='¿Oracle en Colombia tiene edificio propio? #cloud' />
+<a href='https://youtu.be/WM6-NCCcUz0' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/WM6-NCCcUz0/mqdefault.jpg' alt='¿Virtual threads para cálculos pesados? #java' title='¿Virtual threads para cálculos pesados? #java' />
 </a>
 
-<a href='https://youtu.be/qK9UPA_n-MY' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/qK9UPA_n-MY/mqdefault.jpg' alt='¿Qué nube tiene región en Colombia? #cloud' title='¿Qué nube tiene región en Colombia? #cloud' />
+<a href='https://youtu.be/q4ihcB6NJOs' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/q4ihcB6NJOs/mqdefault.jpg' alt='¿Migrar de WebFlux a virtual threads? #java' title='¿Migrar de WebFlux a virtual threads? #java' />
 </a>
 
 

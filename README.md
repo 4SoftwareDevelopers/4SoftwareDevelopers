@@ -22,24 +22,24 @@
     <img width='30%' src='https://img.youtube.com/vi/c11qH9drBoQ/mqdefault.jpg' alt='¿Vale la pena Java si la IA escribe el código?' title='¿Vale la pena Java si la IA escribe el código?' />
 </a>
 
-<a href='https://youtu.be/iz4yH5u71GA' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/iz4yH5u71GA/mqdefault.jpg' alt='¿Cuándo SÍ usar virtual threads? #java' title='¿Cuándo SÍ usar virtual threads? #java' />
+<a href='https://youtu.be/O5viSgnVpbI' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/O5viSgnVpbI/mqdefault.jpg' alt='Cuándo NO usar virtual threads (y qué usar en su lugar)' title='Cuándo NO usar virtual threads (y qué usar en su lugar)' />
 </a>
 
-<a href='https://youtu.be/B3L3Xqum6mo' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/B3L3Xqum6mo/mqdefault.jpg' alt='¿Qué es el pinning en virtual threads? #java' title='¿Qué es el pinning en virtual threads? #java' />
+<a href='https://youtu.be/r_oY0860YIE' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/r_oY0860YIE/mqdefault.jpg' alt='Solo una gran nube tiene región completa aquí (y no es AWS)' title='Solo una gran nube tiene región completa aquí (y no es AWS)' />
 </a>
 
-<a href='https://youtu.be/bSTiF3cu1wY' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/bSTiF3cu1wY/mqdefault.jpg' alt='ThreadLocal con virtual threads #java' title='ThreadLocal con virtual threads #java' />
+<a href='https://youtu.be/ApHeaG0nkD4' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/ApHeaG0nkD4/mqdefault.jpg' alt='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' title='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' />
 </a>
 
-<a href='https://youtu.be/1heyYpYtdS0' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/1heyYpYtdS0/mqdefault.jpg' alt='Virtual threads dentro de un pool: no #java' title='Virtual threads dentro de un pool: no #java' />
+<a href='https://youtu.be/SCXkW34L_Rk' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/SCXkW34L_Rk/mqdefault.jpg' alt='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' title='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' />
 </a>
 
-<a href='https://youtu.be/WM6-NCCcUz0' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/WM6-NCCcUz0/mqdefault.jpg' alt='¿Virtual threads para cálculos pesados? #java' title='¿Virtual threads para cálculos pesados? #java' />
+<a href='https://youtu.be/EgjxGIMgEZ8' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/EgjxGIMgEZ8/mqdefault.jpg' alt='En Java, final no es final' title='En Java, final no es final' />
 </a>
 
 

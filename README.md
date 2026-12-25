@@ -19,7 +19,7 @@
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
 <a href='https://youtu.be/pyVY5WYEF-o' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/pyVY5WYEF-o/mqdefault.jpg' alt='¿Por qué no se cumplen tus metas?' title='¿Por qué no se cumplen tus metas?' />
+    <img width='30%' src='https://img.youtube.com/vi/pyVY5WYEF-o/mqdefault.jpg' alt='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' title='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' />
 </a>
 
 <a href='https://youtu.be/c11qH9drBoQ' target='_blank'>

@@ -18,28 +18,28 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/dUviT0evb7w' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/dUviT0evb7w/mqdefault.jpg' alt='¿Java consume muchos recursos? #java' title='¿Java consume muchos recursos? #java' />
+</a>
+
+<a href='https://youtu.be/y4x1SN0eins' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/y4x1SN0eins/mqdefault.jpg' alt='¿Cambiar a Rust porque lo leíste en Twitter? #rust' title='¿Cambiar a Rust porque lo leíste en Twitter? #rust' />
+</a>
+
+<a href='https://youtu.be/Rd_CM2bQ9uY' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/Rd_CM2bQ9uY/mqdefault.jpg' alt='Antes de pedirle una app a la IA, pregúntale esto #ia' title='Antes de pedirle una app a la IA, pregúntale esto #ia' />
+</a>
+
+<a href='https://youtu.be/2aifTFC6vkA' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/2aifTFC6vkA/mqdefault.jpg' alt='Si empezara hoy, probablemente no elegiría Java #java' title='Si empezara hoy, probablemente no elegiría Java #java' />
+</a>
+
 <a href='https://youtu.be/pyVY5WYEF-o' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/pyVY5WYEF-o/mqdefault.jpg' alt='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' title='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' />
 </a>
 
 <a href='https://youtu.be/c11qH9drBoQ' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/c11qH9drBoQ/mqdefault.jpg' alt='¿Vale la pena Java si la IA escribe el código?' title='¿Vale la pena Java si la IA escribe el código?' />
-</a>
-
-<a href='https://youtu.be/O5viSgnVpbI' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/O5viSgnVpbI/mqdefault.jpg' alt='Cuándo NO usar virtual threads (y qué usar en su lugar)' title='Cuándo NO usar virtual threads (y qué usar en su lugar)' />
-</a>
-
-<a href='https://youtu.be/r_oY0860YIE' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/r_oY0860YIE/mqdefault.jpg' alt='Solo una gran nube tiene región completa aquí (y no es AWS)' title='Solo una gran nube tiene región completa aquí (y no es AWS)' />
-</a>
-
-<a href='https://youtu.be/ApHeaG0nkD4' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/ApHeaG0nkD4/mqdefault.jpg' alt='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' title='¿Qué es el patrón Saga? (y qué hacer si un servicio falla)' />
-</a>
-
-<a href='https://youtu.be/SCXkW34L_Rk' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/SCXkW34L_Rk/mqdefault.jpg' alt='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' title='¿Qué es la idempotencia? | Evita procesos repetidos en tus sistemas' />
 </a>
 
 

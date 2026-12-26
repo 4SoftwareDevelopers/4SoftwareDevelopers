@@ -18,6 +18,10 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/ZvUrCeMIiyg' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/ZvUrCeMIiyg/mqdefault.jpg' alt='Probablemente tiene razón. Pero ese no es el problema' title='Probablemente tiene razón. Pero ese no es el problema' />
+</a>
+
 <a href='https://youtu.be/dUviT0evb7w' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/dUviT0evb7w/mqdefault.jpg' alt='¿Java consume muchos recursos? #java' title='¿Java consume muchos recursos? #java' />
 </a>
@@ -36,10 +40,6 @@
 
 <a href='https://youtu.be/pyVY5WYEF-o' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/pyVY5WYEF-o/mqdefault.jpg' alt='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' title='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' />
-</a>
-
-<a href='https://youtu.be/c11qH9drBoQ' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/c11qH9drBoQ/mqdefault.jpg' alt='¿Vale la pena Java si la IA escribe el código?' title='¿Vale la pena Java si la IA escribe el código?' />
 </a>
 
 

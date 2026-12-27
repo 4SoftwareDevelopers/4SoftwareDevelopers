@@ -18,28 +18,28 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
+<a href='https://youtu.be/4FBPfBlKRyk' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/4FBPfBlKRyk/mqdefault.jpg' alt='3 preguntas para saber si tu meta está bien escrita #metas' title='3 preguntas para saber si tu meta está bien escrita #metas' />
+</a>
+
+<a href='https://youtu.be/mGTM5OgH0J8' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/mGTM5OgH0J8/mqdefault.jpg' alt='¿Vas a aprender Rust este año? No te pongas esta meta #rust' title='¿Vas a aprender Rust este año? No te pongas esta meta #rust' />
+</a>
+
+<a href='https://youtu.be/2i2XQvxWhgA' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/2i2XQvxWhgA/mqdefault.jpg' alt='&amp;quot;Este año voy a ser mejor programador&amp;quot; es una meta vacía #programacion' title='&amp;quot;Este año voy a ser mejor programador&amp;quot; es una meta vacía #programacion' />
+</a>
+
+<a href='https://youtu.be/LuI9wo1xvLw' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/LuI9wo1xvLw/mqdefault.jpg' alt='¿Hacer la lista de propósitos de año nuevo sirve o no? #metas' title='¿Hacer la lista de propósitos de año nuevo sirve o no? #metas' />
+</a>
+
 <a href='https://youtu.be/ZvUrCeMIiyg' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/ZvUrCeMIiyg/mqdefault.jpg' alt='Probablemente tiene razón. Pero ese no es el problema' title='Probablemente tiene razón. Pero ese no es el problema' />
 </a>
 
 <a href='https://youtu.be/dUviT0evb7w' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/dUviT0evb7w/mqdefault.jpg' alt='¿Java consume muchos recursos? #java' title='¿Java consume muchos recursos? #java' />
-</a>
-
-<a href='https://youtu.be/y4x1SN0eins' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/y4x1SN0eins/mqdefault.jpg' alt='¿Cambiar a Rust porque lo leíste en Twitter? #rust' title='¿Cambiar a Rust porque lo leíste en Twitter? #rust' />
-</a>
-
-<a href='https://youtu.be/Rd_CM2bQ9uY' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/Rd_CM2bQ9uY/mqdefault.jpg' alt='Antes de pedirle una app a la IA, pregúntale esto #ia' title='Antes de pedirle una app a la IA, pregúntale esto #ia' />
-</a>
-
-<a href='https://youtu.be/2aifTFC6vkA' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/2aifTFC6vkA/mqdefault.jpg' alt='Si empezara hoy, probablemente no elegiría Java #java' title='Si empezara hoy, probablemente no elegiría Java #java' />
-</a>
-
-<a href='https://youtu.be/pyVY5WYEF-o' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/pyVY5WYEF-o/mqdefault.jpg' alt='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' title='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' />
 </a>
 
 

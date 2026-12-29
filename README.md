@@ -18,28 +18,28 @@
  
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
-<a href='https://youtu.be/4FBPfBlKRyk' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/4FBPfBlKRyk/mqdefault.jpg' alt='3 preguntas para saber si tu meta está bien escrita #metas' title='3 preguntas para saber si tu meta está bien escrita #metas' />
-</a>
-
-<a href='https://youtu.be/mGTM5OgH0J8' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/mGTM5OgH0J8/mqdefault.jpg' alt='¿Vas a aprender Rust este año? No te pongas esta meta #rust' title='¿Vas a aprender Rust este año? No te pongas esta meta #rust' />
-</a>
-
-<a href='https://youtu.be/2i2XQvxWhgA' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/2i2XQvxWhgA/mqdefault.jpg' alt='&amp;quot;Este año voy a ser mejor programador&amp;quot; es una meta vacía #programacion' title='&amp;quot;Este año voy a ser mejor programador&amp;quot; es una meta vacía #programacion' />
-</a>
-
-<a href='https://youtu.be/LuI9wo1xvLw' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/LuI9wo1xvLw/mqdefault.jpg' alt='¿Hacer la lista de propósitos de año nuevo sirve o no? #metas' title='¿Hacer la lista de propósitos de año nuevo sirve o no? #metas' />
+<a href='https://youtu.be/CCCNFBpkeF8' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/CCCNFBpkeF8/mqdefault.jpg' alt='Pasamos de una versión al mes a varias por semana con IA' title='Pasamos de una versión al mes a varias por semana con IA' />
 </a>
 
 <a href='https://youtu.be/ZvUrCeMIiyg' target='_blank'>
     <img width='30%' src='https://img.youtube.com/vi/ZvUrCeMIiyg/mqdefault.jpg' alt='Probablemente tiene razón. Pero ese no es el problema' title='Probablemente tiene razón. Pero ese no es el problema' />
 </a>
 
-<a href='https://youtu.be/dUviT0evb7w' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/dUviT0evb7w/mqdefault.jpg' alt='¿Java consume muchos recursos? #java' title='¿Java consume muchos recursos? #java' />
+<a href='https://youtu.be/pyVY5WYEF-o' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/pyVY5WYEF-o/mqdefault.jpg' alt='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' title='¿Sirve de algo hacer tu lista de propósitos de año nuevo?' />
+</a>
+
+<a href='https://youtu.be/c11qH9drBoQ' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/c11qH9drBoQ/mqdefault.jpg' alt='¿Vale la pena Java si la IA escribe el código?' title='¿Vale la pena Java si la IA escribe el código?' />
+</a>
+
+<a href='https://youtu.be/O5viSgnVpbI' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/O5viSgnVpbI/mqdefault.jpg' alt='Cuándo NO usar virtual threads (y qué usar en su lugar)' title='Cuándo NO usar virtual threads (y qué usar en su lugar)' />
+</a>
+
+<a href='https://youtu.be/r_oY0860YIE' target='_blank'>
+    <img width='30%' src='https://img.youtube.com/vi/r_oY0860YIE/mqdefault.jpg' alt='Solo una gran nube tiene región completa aquí (y no es AWS)' title='Solo una gran nube tiene región completa aquí (y no es AWS)' />
 </a>
 
 

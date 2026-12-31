@@ -19,7 +19,7 @@
 ### 📹 Últimos vídeos en nuestro [canal de Youtube](https://youtube.com/4SoftwareDevelopers?sub_confirmation=1)
 
 <a href='https://youtu.be/CCCNFBpkeF8' target='_blank'>
-    <img width='30%' src='https://img.youtube.com/vi/CCCNFBpkeF8/mqdefault.jpg' alt='Pasamos de una versión al mes a varias por semana con IA' title='Pasamos de una versión al mes a varias por semana con IA' />
+    <img width='30%' src='https://img.youtube.com/vi/CCCNFBpkeF8/mqdefault.jpg' alt='¿Vale la pena programar con agentes de IA en producción?' title='¿Vale la pena programar con agentes de IA en producción?' />
 </a>
 
 <a href='https://youtu.be/ZvUrCeMIiyg' target='_blank'>
